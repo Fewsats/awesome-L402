@@ -123,3 +123,4 @@ Feel free to open a PR adding a new entry or section to the repository.
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+- [ck42x Agent API](https://www.ck42x.com/api/v2) - L402-gated hostile-traffic digest for a live public host: bot and scanner fingerprints, request counts by network block, live counters and a free two-row preview. Two tiers (1,000 sandbox / 18,750 production), a free solvable CTF, and an RFC 9727 api-catalog. Lightning or onchain, no account. [OpenAPI](https://www.ck42x.com/api/v2/openapi.json)
