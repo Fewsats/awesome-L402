@@ -83,6 +83,7 @@ The following list will provide you with detailed insights and resources to enha
 - [sparkbtcbot-skill](https://github.com/echennells/sparkbtcbot-skill) - Agent wallet skill for the Spark Bitcoin L2. Gives agents a way to pay through L402 paywalls and reach gated APIs. Ships as an agent skill file and npm package.
 - [The Ark AI](https://arknode.ai) - 120+ AI services payable via Lightning L402 — research, summarize, translate, code gen, image gen, document gen. Built with LNbits in Nairobi, Kenya.
 - [Satsback](https://satsback.com) - Bitcoin cashback for AI agents. Browse 25,000+ online retailers, generate affiliate-tracked links, and earn sats on purchases, paid straight to a Lightning address. Registration is a standard L402 dance (21 sats), no signup and no API keys; MCP server included. [Agent discovery](https://satsback.com/.well-known/agents.json).
+- [Lampo](https://lampo.run) - Public pi402 seller: OpenAI-compatible LLM inference (Kimi, GLM, DeepSeek) paid per token over L402 or MPP with prepaid token bundles, no account or API key. Built on Aperture, Lightmeter and Wavelength. [Source](https://github.com/lamporun/lampo).
 - [Sats4AI](https://sats4ai.com) - 40+ pay-per-use AI tools over L402 and MCP: phone calls, SMS, fax, voice in 602 languages, translation, audiobooks. No signup, no API keys, no KYC. [L402 client examples](https://github.com/cnghockey/sats4ai-l402-examples) in Python, Node.js and curl.
 
 <a name="tools" />
@@ -95,6 +96,8 @@ The following list will provide you with detailed insights and resources to enha
 - [LSAT-middleware](https://github.com/getAlby/lsat-middleware) - A Golang middleware library for the Gin and Echo frameworks, enabling Bitcoin Lightning paywalls and authentication via the L402 protocol.
 - [l402_middleware](https://github.com/DhananjayPurohit/l402_middleware) - A rust middleware library, enabling Bitcoin Lightning paywalls and authentication via the L402 protocol.
 - [Lightning Enable MCP](https://github.com/refined-element/lightning-enable-mcp) - Open-source (MIT) MCP server giving AI agents Lightning payment abilities: pay invoices, access L402-protected APIs, and mint/verify L402 challenges as a producer. .NET and Python builds; works with Strike, LND, and NWC wallets.
+- [l402-bridge](https://github.com/lamporun/l402-bridge) - Local OpenAI-compatible proxy that lets any tool (OpenClaw, Aider, Cline, Open WebUI, scripts) pay L402 inference sellers from any Nostr Wallet Connect wallet, with per-payment and daily limits. MIT, built on aperture-client.
+- [ngx-l402](https://github.com/ngx-l402/ngx-l402) - nginx module that puts a self-hosted, non-custodial L402 paywall in front of any HTTP API or MCP server. Accepts Cashu ecash and prices each HTTP endpoint and MCP tool separately.
 
 <a name="companies" />
 
