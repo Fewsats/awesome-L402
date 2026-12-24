@@ -84,6 +84,7 @@ The following list will provide you with detailed insights and resources to enha
 - [The Ark AI](https://arknode.ai) - 120+ AI services payable via Lightning L402 — research, summarize, translate, code gen, image gen, document gen. Built with LNbits in Nairobi, Kenya.
 - [Satsback](https://satsback.com) - Bitcoin cashback for AI agents. Browse 25,000+ online retailers, generate affiliate-tracked links, and earn sats on purchases, paid straight to a Lightning address. Registration is a standard L402 dance (21 sats), no signup and no API keys; MCP server included. [Agent discovery](https://satsback.com/.well-known/agents.json).
 - [Lampo](https://lampo.run) - Public pi402 seller: OpenAI-compatible LLM inference (Kimi, GLM, DeepSeek) paid per token over L402 or MPP with prepaid token bundles, no account or API key. Built on Aperture, Lightmeter and Wavelength. [Source](https://github.com/lamporun/lampo).
+- [SatsForge L402 API](https://github.com/satsforge-labs/satsforge-l402-api) - Pay-per-call web tools for AI agents: page metadata, clean Markdown, DNS/TLS audit, live web search and rendered pages, with 5 free calls per 24 hours and a 5,000-sat prepaid bundle. Ships a stdio MCP server, A2A JSON-RPC endpoints and L402 discovery.
 
 <a name="tools" />
 
